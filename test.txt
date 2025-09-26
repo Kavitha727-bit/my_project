@@ -1,5 +1,2 @@
-Hello Git!
-This is a second line.
-yes this is a second line.
-Another line for practice.
-
+This is my second file
+yes it creates a new file replace of old
